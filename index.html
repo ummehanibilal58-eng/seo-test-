@@ -712,6 +712,34 @@
     </style>
     <!-- CSS ENDS HERE -->
 
+
+    <!-- SEO: JSON-LD structured data (Schema.org) -->
+    <!-- Replace yourdomain.com with your real domain before publishing. -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://yourdomain.com/#organization",
+          "name": "Wanderly Travel",
+          "url": "https://yourdomain.com/",
+          "description": "A travel and tourism platform helping visitors discover destinations and plan travel experiences."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://yourdomain.com/#website",
+          "url": "https://yourdomain.com/",
+          "name": "Wanderly",
+          "publisher": {
+            "@id": "https://yourdomain.com/#organization"
+          },
+          "inLanguage": "en"
+        }
+      ]
+    }
+    </script>
+
 </head>
 
 <body>
